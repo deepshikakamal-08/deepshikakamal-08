@@ -1,68 +1,29 @@
-<h1 align="center">Deepshika K</h1>
+<img src="./assets/banner.svg" alt="Deepshika K, AI Security and AI/ML Developer" width="100%" />
 
 <p align="center">
-  <b>AI Security &amp; AI/ML Developer</b><br/>
-  I build AI systems that check their own work: anomaly detectors tested honestly, and LLM apps that don't trust the LLM.
+  <a href="https://www.linkedin.com/in/deepshikakamal/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40" /></a>
+  &nbsp;
+  <a href="mailto:deepshika283@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="40" /></a>
+  &nbsp;
+  <a href="https://github.com/deepshikakamal-08/deepshika-portfolio" title="Portfolio"><img src="https://skillicons.dev/icons?i=github" alt="Portfolio" height="40" /></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/deepshikakamal/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:deepshika283@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/deepshikakamal-08/deepshika-portfolio"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/></a>
-</p>
+## About
 
-- **Open to:** AI security and AI/ML roles
-- **Studying:** B.Tech CSE at SRM IST, Kattankulathur (2024 – 2028), CGPA 9.04 / 10
-- **Hackathons:** 1st place at Aarvam, rank 6 of 166 at haX.baby 404, two Top 50 finals at We Code Coders
+I'm a B.Tech CSE student at SRM IST, Kattankulathur (2024 – 2028, CGPA 9.04 / 10). I build anomaly detectors and LLM apps, and I care most about what happens when the model is wrong: catching made-up quotes, blocking prompt injection, and testing on future data instead of an easy random split.
 
-## AI security projects
+**Open to AI security and AI/ML roles.**
 
-### [RegGuard](https://github.com/deepshikakamal-08/regguard) · [Live demo](https://regguard-sigma.vercel.app/)
-Finds anomalies in system logs, explains each flagged session and drafts a CERT-In incident report.
-- Evaluated on the full HDFS log (11.2M lines): LSTM trained on normal logs only, F1 **0.931**; Random Forest, F1 **0.997**
-- Showed how random splits mislead: on BlueGene/L logs, supervised F1 dropped from **0.99 to 0.24** when tested on future data
+## Selected projects
 
-`Python` `PyTorch` `scikit-learn` `FastAPI` `React`
-
-### SynLock AI · Industry-mentored team research
-A room and equipment booking system where a local LLM reads the request, but only a constraint solver, a validator and atomic SQL commits can approve it.
-- No encoded constraint broken across **1,773 requests**
-- Found an LLM safety gap: invented groups that passed every database check
-- Co-authored an IEEE-format paper
-
-`Qwen3` `OR-Tools CP-SAT` `FastAPI` `MySQL`
-
-### [BriefReady](https://github.com/deepshikakamal-08/briefready) · [Live demo](https://briefready-rose.vercel.app/)
-Turns a vague client request into a brief marked Confirmed, Unclear or Missing, with the client's own words as proof.
-- Rejects AI quotes that aren't in the source, flags prompt injection and masks contact details
-- Falls back to a second AI provider, then to rules, so a review still appears if the AI is down
-
-`Python` `FastAPI` `Sarvam AI`
-
-### [Brandproof](https://github.com/deepshikakamal-08/brandproof) · [Live demo](https://brandproof-opal.vercel.app/)
-Checks content against a company's brand rules and approved facts in English, Tamil, Hindi, Tanglish and Hinglish.
-- Keeps an AI finding only if it cites a real rule and quotes text that is really in the draft
-- Role-based review workflow with an audit log
-
-`Python` `FastAPI` `Hybrid retrieval (BM25 + embeddings)`
-
-## Applied ML projects
-
-### [Fireline](https://github.com/deepshikakamal-08/fireline) · [Live demo](https://fireline-08.streamlit.app)
-Wildfire simulator and planner for six firefighting crews in the Nilgiris, built for Ooty Hacks 2026.
-- Best plan cut mean burned area by **61%** against sending crews to the nearest fire, over 40 simulated test fires
-- Particle filter locates hidden fire from late, noisy sensors (AUC **0.946**)
-
-`Python` `XGBoost` `Streamlit`
-
-### [Namma Ooru](https://github.com/deepshikakamal-08/namma-ooru) · [Live demo](https://namma-ooru-xylp.vercel.app/)
-Tamil/English voice app that catches document mismatches before residents apply for local government services. **1st place, Aarvam 24-Hour Hackathon.**
-- Name-matching model: **95%** accuracy against 75% for fuzzy matching, on 100 hand-labelled pairs
-- Role-based access checked in the page, the API and the database
-
-`FastAPI` `React` `Supabase`
-
-**More:** [Shell & Co. 404](https://github.com/deepshikakamal-08/shell-and-co-404) · [SafeBank Guardian](https://github.com/deepshikakamal-08/safebank-guardian) · [PreeclampSense](https://github.com/deepshikakamal-08/preeclampsense-dashboard) · [Smart Shopping Mall Navigator](https://github.com/deepshikakamal-08/smart-shopping-mall-navigator)
+| Project | What it does | Result |
+| --- | --- | --- |
+| **[RegGuard](https://github.com/deepshikakamal-08/regguard)**<br/>[Live demo](https://regguard-sigma.vercel.app/) | Finds anomalies in system logs, explains each one and drafts a CERT-In incident report. | F1 **0.931** on 11.2M log lines, with an LSTM trained only on normal logs |
+| **SynLock AI**<br/>Team research, industry mentor | Room booking where an LLM reads the request, but only a constraint solver and validator can approve it. | No encoded constraint broken in **1,773** requests; IEEE-format paper |
+| **[BriefReady](https://github.com/deepshikakamal-08/briefready)**<br/>[Live demo](https://briefready-rose.vercel.app/) | Turns vague client requests into briefs backed by the client's own words. | Rejects invented quotes, flags prompt injection, masks contact details |
+| **[Brandproof](https://github.com/deepshikakamal-08/brandproof)**<br/>[Live demo](https://brandproof-opal.vercel.app/) | Checks content against brand rules in English, Tamil, Hindi, Tanglish and Hinglish. | **Top 50**, We Code Coders; every AI finding must cite a real rule |
+| **[Fireline](https://github.com/deepshikakamal-08/fireline)**<br/>[Live demo](https://fireline-08.streamlit.app) | Simulates wildfires in the Nilgiris and plans where six crews should go. | **61%** less burned area than sending crews to the nearest fire (40 simulated fires) |
+| **[Namma Ooru](https://github.com/deepshikakamal-08/namma-ooru)**<br/>[Live demo](https://namma-ooru-xylp.vercel.app/) | Tamil/English voice app that catches document mismatches before people apply for local services. | **1st place**, Aarvam; name matching **95%** vs 75% for fuzzy matching |
 
 ## Hackathon results
 
@@ -75,14 +36,23 @@ Tamil/English voice app that catches document mismatches before residents apply 
 
 ## Tech stack
 
-| | |
-|---|---|
-| **AI security** | Log anomaly detection, prompt-injection defence, PII redaction, access control |
-| **ML** | PyTorch, scikit-learn, TensorFlow, XGBoost, pandas, NumPy |
-| **Languages** | Python, JavaScript, TypeScript, C++, Java |
-| **Backend and web** | FastAPI, Node.js, Express, React |
-| **Data** | PostgreSQL, MySQL, SQLite, Supabase, Firebase |
-| **Tools** | Docker, Git, Vercel, Netlify, Figma |
+### Languages
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,cpp,java" alt="Python, JavaScript, TypeScript, C++, Java" height="40" />
+
+### AI/ML and security
+
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow" alt="PyTorch, scikit-learn, TensorFlow" height="40" />
+
+XGBoost, pandas, NumPy, OR-Tools, log anomaly detection, prompt-injection defence, PII redaction
+
+### Backend and frontend
+
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,react" alt="FastAPI, Node.js, Express, React" height="40" />
+
+### Data and tools
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,firebase,docker,git,vercel" alt="PostgreSQL, MySQL, SQLite, Supabase, Firebase, Docker, Git, Vercel" height="40" />
 
 <p align="center">
   <picture>

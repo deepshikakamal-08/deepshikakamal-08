@@ -5,7 +5,7 @@
   &nbsp;
   <a href="mailto:deepshika283@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="40" /></a>
   &nbsp;
-  <a href="https://github.com/deepshikakamal-08/deepshika-portfolio" title="Portfolio"><img src="https://skillicons.dev/icons?i=github" alt="Portfolio" height="40" /></a>
+  <a href="https://deepshikakamal-08.github.io/deepshika-portfolio/" title="Portfolio"><img src="https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge" alt="Portfolio" height="40" /></a>
 </p>
 
 ## About

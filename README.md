@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I'm Deepshika K</h1>
+<h1 align="center">Deepshika K</h1>
 
 <p align="center">
-  <b>AI Security and AI/ML Developer</b><br/>
-  CSE undergrad at SRM Institute of Science and Technology, Chennai · building anomaly detection systems and LLM apps with prompt-injection and PII safeguards
+  <b>AI Security &amp; AI/ML Developer</b><br/>
+  I build AI systems that check their own work: anomaly detectors tested honestly, and LLM apps that don't trust the LLM.
 </p>
 
 <p align="center">
@@ -11,107 +11,78 @@
   <a href="https://github.com/deepshikakamal-08/deepshika-portfolio"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/></a>
 </p>
 
----
+- **Open to:** AI security and AI/ML roles
+- **Studying:** B.Tech CSE at SRM IST, Kattankulathur (2024 – 2028), CGPA 9.04 / 10
+- **Hackathons:** 1st place at Aarvam, rank 6 of 166 at haX.baby 404, two Top 50 finals at We Code Coders
 
-## About
+## AI security projects
 
-- B.Tech Computer Science and Engineering, SRM IST Kattankulathur (2024 – 2028) · CGPA 9.04 / 10
-- Focused on **AI security** and **applied machine learning**: log anomaly detection, prompt-injection defence, PII redaction and access control
-- Hackathon-winning team lead, looking for **AI security and AI/ML roles**
+### [RegGuard](https://github.com/deepshikakamal-08/regguard) · [Live demo](https://regguard-sigma.vercel.app/)
+Finds anomalies in system logs, explains each flagged session and drafts a CERT-In incident report.
+- Evaluated on the full HDFS log (11.2M lines): LSTM trained on normal logs only, F1 **0.931**; Random Forest, F1 **0.997**
+- Showed how random splits mislead: on BlueGene/L logs, supervised F1 dropped from **0.99 to 0.24** when tested on future data
 
-## Featured projects
+`Python` `PyTorch` `scikit-learn` `FastAPI` `React`
 
-<table>
-  <tr>
-    <th align="left">Project</th>
-    <th align="left">What it does</th>
-    <th align="left">Stack</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/deepshikakamal-08/regguard"><b>RegGuard</b></a><br/><a href="https://regguard-sigma.vercel.app/">Live demo</a></td>
-    <td>Log anomaly detection on 11.2M HDFS log lines (575K sessions). LSTM trained only on normal logs reached F1 0.931, Random Forest 0.997. Shows that random splits overstate accuracy: on BlueGene/L, F1 fell from 0.99 to 0.24 on future logs. Explains flagged sessions and drafts CERT-In incident reports.</td>
-    <td>Python, PyTorch, scikit-learn, FastAPI, React</td>
-  </tr>
-  <tr>
-    <td><b>SynLock AI</b><br/>Industry-mentored research</td>
-    <td>Co-authored IEEE-format paper on a room and equipment booking system where a local LLM reads requests but only a constraint solver, a validator and atomic SQL commits can approve a booking. No encoded constraint broken across 1,773 requests; surfaced an LLM safety gap where invented groups passed every database check.</td>
-    <td>Qwen3, OR-Tools CP-SAT, FastAPI, MySQL</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/deepshikakamal-08/briefready"><b>BriefReady</b></a><br/><a href="https://briefready-rose.vercel.app/">Live demo</a></td>
-    <td>LLM requirements auditor that turns vague client requests into briefs, rejects AI quotes not found in the source, flags prompt injection and masks contact details.</td>
-    <td>Python, FastAPI, Sarvam AI</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/deepshikakamal-08/fireline"><b>Fireline</b></a></td>
-    <td>Wildfire simulator and six-unit crew planner with A* routing and Monte Carlo forecasts; best plan cut mean burned area by 61% against a nearest-fire baseline. Particle filter locates hidden fire from noisy sensors (AUC 0.946).</td>
-    <td>Python, XGBoost, Streamlit</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/deepshikakamal-08/namma-ooru"><b>Namma Ooru</b></a><br/><a href="https://namma-ooru-xylp.vercel.app/">Live demo</a></td>
-    <td>Tamil/English voice app for local government services, with 27 API endpoints, role-based access and row-level security. Name-matching model hits 95% vs 75% for fuzzy matching. <b>1st place, Aarvam 24-Hour Hackathon.</b></td>
-    <td>FastAPI, React</td>
-  </tr>
-</table>
+### SynLock AI · Industry-mentored team research
+A room and equipment booking system where a local LLM reads the request, but only a constraint solver, a validator and atomic SQL commits can approve it.
+- No encoded constraint broken across **1,773 requests**
+- Found an LLM safety gap: invented groups that passed every database check
+- Co-authored an IEEE-format paper
 
-More: [PreeclampSense](https://github.com/deepshikakamal-08/preeclampsense-dashboard) · [SafeBank Guardian](https://github.com/deepshikakamal-08/safebank-guardian) · [Smart Shopping Mall Navigator](https://github.com/deepshikakamal-08/smart-shopping-mall-navigator) · [Portfolio](https://github.com/deepshikakamal-08/deepshika-portfolio)
+`Qwen3` `OR-Tools CP-SAT` `FastAPI` `MySQL`
 
-## Achievements
+### [BriefReady](https://github.com/deepshikakamal-08/briefready) · [Live demo](https://briefready-rose.vercel.app/)
+Turns a vague client request into a brief marked Confirmed, Unclear or Missing, with the client's own words as proof.
+- Rejects AI quotes that aren't in the source, flags prompt injection and masks contact details
+- Falls back to a second AI provider, then to rules, so a review still appears if the AI is down
 
-- **Winner (1st place)**, Aarvam 24-Hour Hackathon, Oct 2026 – team lead, Namma Ooru
-- **Rank 6 of 166**, haX.baby 404 Hackathon (15,000+ registrations), Nov 2026 – team captain, Shell & Co. ([live demo](https://shell-and-co-404.vercel.app/))
-- **Top 50 Finalist**, We Code Coders Hackathon, Nov 2026 – solo, Brandproof AI brand checker ([live demo](https://brandproof-opal.vercel.app/))
-- **Top 50 Finalist**, We Code Coders Hackathon, Dec 2026 – team lead, BriefReady
+`Python` `FastAPI` `Sarvam AI`
+
+### [Brandproof](https://github.com/deepshikakamal-08/brandproof) · [Live demo](https://brandproof-opal.vercel.app/)
+Checks content against a company's brand rules and approved facts in English, Tamil, Hindi, Tanglish and Hinglish.
+- Keeps an AI finding only if it cites a real rule and quotes text that is really in the draft
+- Role-based review workflow with an audit log
+
+`Python` `FastAPI` `Hybrid retrieval (BM25 + embeddings)`
+
+## Applied ML projects
+
+### [Fireline](https://github.com/deepshikakamal-08/fireline) · [Live demo](https://fireline-08.streamlit.app)
+Wildfire simulator and planner for six firefighting crews in the Nilgiris, built for Ooty Hacks 2026.
+- Best plan cut mean burned area by **61%** against sending crews to the nearest fire, over 40 simulated test fires
+- Particle filter locates hidden fire from late, noisy sensors (AUC **0.946**)
+
+`Python` `XGBoost` `Streamlit`
+
+### [Namma Ooru](https://github.com/deepshikakamal-08/namma-ooru) · [Live demo](https://namma-ooru-xylp.vercel.app/)
+Tamil/English voice app that catches document mismatches before residents apply for local government services. **1st place, Aarvam 24-Hour Hackathon.**
+- Name-matching model: **95%** accuracy against 75% for fuzzy matching, on 100 hand-labelled pairs
+- Role-based access checked in the page, the API and the database
+
+`FastAPI` `React` `Supabase`
+
+**More:** [Shell & Co. 404](https://github.com/deepshikakamal-08/shell-and-co-404) · [SafeBank Guardian](https://github.com/deepshikakamal-08/safebank-guardian) · [PreeclampSense](https://github.com/deepshikakamal-08/preeclampsense-dashboard) · [Smart Shopping Mall Navigator](https://github.com/deepshikakamal-08/smart-shopping-mall-navigator)
+
+## Hackathon results
+
+| Result | Event | Project | Role |
+|---|---|---|---|
+| **1st place** | Aarvam 24-Hour Hackathon, Oct 2026 | Namma Ooru | Team lead |
+| **Rank 6 of 166** | haX.baby 404 Hackathon, Nov 2026 | [Shell & Co.](https://shell-and-co-404.vercel.app/) | Team captain |
+| **Top 50 finalist** | We Code Coders, Nov 2026 | Brandproof | Solo |
+| **Top 50 finalist** | We Code Coders, Dec 2026 | BriefReady | Team lead |
 
 ## Tech stack
 
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,js,ts,html,css,cpp,java" alt="Languages"/></td>
-  </tr>
-  <tr>
-    <td><b>ML / Data</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow" alt="ML frameworks"/>
-      <br/>
-      <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-      <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge" alt="XGBoost"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>AI security / LLM</b></td>
-    <td>Log anomaly detection · Prompt-injection defence · PII redaction · Access control · Gemini</td>
-  </tr>
-  <tr>
-    <td><b>Backend &amp; web</b></td>
-    <td><img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,react" alt="Backend and web"/></td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,firebase" alt="Databases"/></td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,git,github,vercel,netlify,figma" alt="Tools"/></td>
-  </tr>
-</table>
-
-**Languages spoken:** English · Tamil · Hindi
-
-## GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=deepshikakamal-08&theme=dark&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=deepshikakamal-08&theme=dark&hide_border=true&layout=compact" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=deepshikakamal-08&theme=dark&hide_border=true" alt="GitHub streak"/>
-</p>
-
-## Contribution snake
+| | |
+|---|---|
+| **AI security** | Log anomaly detection, prompt-injection defence, PII redaction, access control |
+| **ML** | PyTorch, scikit-learn, TensorFlow, XGBoost, pandas, NumPy |
+| **Languages** | Python, JavaScript, TypeScript, C++, Java |
+| **Backend and web** | FastAPI, Node.js, Express, React |
+| **Data** | PostgreSQL, MySQL, SQLite, Supabase, Firebase |
+| **Tools** | Docker, Git, Vercel, Netlify, Figma |
 
 <p align="center">
   <picture>
@@ -119,7 +90,4 @@ More: [PreeclampSense](https://github.com/deepshikakamal-08/preeclampsense-dashb
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deepshikakamal-08/deepshikakamal-08/output/github-snake.svg" />
     <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/deepshikakamal-08/deepshikakamal-08/output/github-snake.svg" />
   </picture>
-</p>
-<p align="center">
- <img alt="Profile views" src="https://visitor-badge.laobi.icu/badge?page_id=deepshikakamal-08.deepshikakamal-08" />
 </p>
